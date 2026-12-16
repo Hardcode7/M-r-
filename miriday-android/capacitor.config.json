@@ -1,0 +1,9 @@
+{
+  "appId": "com.miristudio.miriday",
+  "appName": "Mırı Day",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_icon_config_sample", "iconColor": "#2563EB" }
+  }
+}
